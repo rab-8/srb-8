@@ -56,12 +56,14 @@
     .top-content h1 {
       color: green;
       margin: 0 0 14px;
+      font-family: 'SolaimanLipi';
       font-size: clamp(30px, 5vw, 54px);
       line-height: 1.25;
     }
 
     .top-content p {
       color: yellow;
+      font-family: 'SolaimanLipi';
       margin: 0 auto;
       max-width: 680px;
       font-size: clamp(16px, 2.2vw, 20px);
